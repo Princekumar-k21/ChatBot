@@ -1,0 +1,16 @@
+# virtual environment
+env/
+venv/
+
+# environment variables
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
